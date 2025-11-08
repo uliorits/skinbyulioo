@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Django stuff
+db.sqlite3
+*.log
+
+# Environment variables
+.env
+
+# OS-specific files
+.DS_Store
+
+# IDEs and editors
+.idea/
+.vscode/
+
+# Byte-compiled and cache
+*.egg-info/
